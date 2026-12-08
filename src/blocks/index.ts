@@ -1,0 +1,17 @@
+export { HeaderBasisfonds, headerBasisfondsDefaults, type HeaderBasisfondsProps } from "./header-06";
+export { HeroFerrow, heroFerrowDefaults, type HeroFerrowProps } from "./hero-09";
+export { LogosAshgroveKerr, logosAshgroveKerrDefaults, type LogosAshgroveKerrProps } from "./logos-02";
+export { FeatureBestek, featureBestekDefaults, type FeatureBestekProps } from "./features-04";
+export { TabsKandor, tabsKandorDefaults, type TabsKandorProps } from "./feature-tabs-03";
+export { PricingTussock, pricingTussockDefaults, type PricingTussockProps } from "./pricing-15";
+export { PricingDeskside, pricingDesksideDefaults, type PricingDesksideProps } from "./pricing-02";
+export { ComparisonTable, comparisonTableDefaults, type ComparisonTableProps } from "./comparison-table";
+export { TestimonialsTerplijn, testimonialsTerplijnDefaults, type TestimonialsTerplijnProps } from "./testimonials-08";
+export { StatsRow, statsRowDefaults, type StatsRowProps } from "./stats-01";
+export { FaqKoplamp, faqKoplampDefaults, type FaqKoplampProps } from "./faq-06";
+export { CtaInval, ctaInvalDefaults, type CtaInvalProps } from "./call-to-action-03";
+export { AuthHazelmere, authHazelmereDefaults, type AuthHazelmereProps } from "./auth-22";
+export { AuthLowband, authLowbandDefaults, type AuthLowbandProps } from "./auth-04";
+export { ContactForm, contactFormDefaults, type ContactFormProps } from "./contact-form";
+export { ChangelogList, changelogListDefaults, type ChangelogListProps } from "./changelog-01";
+export { FooterEarshot, footerEarshotDefaults, type FooterEarshotProps } from "./footer-11";

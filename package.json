@@ -1,0 +1,36 @@
+{
+  "name": "@themesdev/free-shadcn-blocks",
+  "version": "1.0.0",
+  "description": "Free, MIT-licensed shadcn/ui blocks and SaaS starter pages from themes.dev — built for Tailwind CSS v4, React 19, and 4 primitive bases (Base UI, Radix UI, React Aria, vercel-labs/ui).",
+  "license": "MIT",
+  "private": true,
+  "homepage": "https://www.themes.dev/free/?ref=github-free-blocks",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/themesdev/free-shadcn-blocks.git"
+  },
+  "scripts": {
+    "dev": "next dev --turbopack",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@base-ui/react": "^1.9.0",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "lucide-react": "^1.77.0",
+    "next": "^15.3.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "tailwind-merge": "^3.7.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.1.0",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "tailwindcss": "^4.1.0",
+    "typescript": "^5.9.0"
+  }
+}
