@@ -4,7 +4,7 @@
 
 An open-source, MIT-licensed Next.js + React 19 + Tailwind CSS v4 starter packing 17 curated free shadcn/ui blocks and 4 ready-to-run SaaS starter pages (`/` landing, `/pricing`, `/auth`, `/changelog`) from [themes.dev](https://www.themes.dev/?ref=github-free-blocks).
 
-> Pick any of **4 primitive bases** — **Base UI**, **Radix UI**, **React Aria**, or **vercel-labs/ui (`@ui-sdk/core`)** — and keep a consistent design system across every block.
+> Pick any of **4 primitive bases** — **Base UI**, **Radix UI**, **React Aria**, or **vercel-labs/ui (`@ui-sdk/react`)** — and keep a consistent design system across every block.
 
 ---
 
@@ -59,7 +59,7 @@ npx shadcn@latest add https://www.themes.dev/r/ui/radix/hero-09.json
 # React Aria (aria-nova)
 npx shadcn@latest add https://www.themes.dev/r/ui/aria/hero-09.json
 
-# vercel-labs/ui (@ui-sdk/core)
+# vercel-labs/ui (@ui-sdk/react)
 npx shadcn@latest add https://www.themes.dev/r/ui/ui-sdk/ui-sdk-hero.json
 ```
 
